@@ -69,6 +69,7 @@ header {
 	display: flex;
 	justify-content: space-between;
 	align-items: center;
+	flex-wrap: wrap;
 }
 
 .logo {
@@ -77,9 +78,24 @@ header {
 	text-decoration: none;
 }
 
+.menu-boton {
+	background: none;
+	border: 1px solid var(--borde);
+	border-radius: 8px;
+	padding: var(--espacio-1) var(--espacio-2);
+	font-size: 1.25rem;
+	cursor: pointer;
+}
+
 nav {
+	display: none;
+	flex-direction: column;
+	width: 100%;
+	gap: var(--espacio-2);
+}
+
+nav.abierto {
 	display: flex;
-	gap: 1rem;
 }
 
 nav a {
@@ -88,6 +104,18 @@ nav a {
 
 nav a:hover {
 	text-decoration: underline;
+}
+
+@media (min-width: 40rem) {
+	.menu-boton {
+		display: none;
+	}
+
+	nav {
+		display: flex;
+		flex-direction: row;
+		width: auto;
+	}
 }
 
 /* Main */
@@ -194,6 +222,9 @@ footer {
 	color: var(--texto-suave);
 	padding: var(--espacio-2);
 	border-top: 1px solid var(--borde);
+	display: flex;
+	justify-content: center;
+	gap: var(--espacio-2);
 }
 
 

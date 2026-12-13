@@ -16,7 +16,8 @@
 <body>
 	<header>
 		<a href="#inicio" class="logo">Alex</a>
-		<nav>
+		<button class="menu-boton" aria-label="Abrir menú" aria-expanded="false">☰</button>
+		<nav id="menu">
 			<a href="#inicio">Inicio</a>
 			<a href="#proyectos">Proyectos</a>
 			<a href="#sobre-mi">Sobre mí</a>
@@ -38,7 +39,7 @@
 			<div class="cards">
 				<article class="card proyecto">
 					<img src="img/app_tareas.png" alt="Captura del proyecto App de tareas">
-					<h3>App tareas</h3>
+					<h3>App de tareas</h3>
 					<p>Esta es una aplicación simple de gestión de tareas que permite a los usuarios crear, editar y eliminar tareas. Almacena los datos en el almacenamiento local del navegador. Construida con React y Tailwind CSS.</p>
 					<a href="https://app-tareaas.netlify.app/" target="_blank" rel="noopener noreferrer">Ver proyecto</a>
 				</article>
@@ -82,10 +83,11 @@
 	</main>
 
 	<footer>
-		<small>© 2026 Alex |</small>
+		<small>© 2026 Alex</small>
 		  <a href="https://www.linkedin.com/in/al3ex-andres/" target="_blank" rel="noopener noreferrer">Linkedin</a>
 		  <a href="https://github.com/Alex831612" target="_blank" rel="noopener noreferrer">Github</a>
 	</footer>
 
+	<script src="script.js"></script>
 </body>
 </html>
